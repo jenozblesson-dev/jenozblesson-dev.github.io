@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jenoz Blesson Amos</title>
+<meta property="og:title" content="Jenoz Blesson Amos">
+<meta property="og:description" content="I improve anti-money laundering controls, and I know where AI can help. AML projects from my professional work, and AI projects from a practice company.">
+<meta property="og:url" content="https://jenozblesson-dev.github.io/">
+<meta name="description" content="I improve anti-money laundering controls, and I know where AI can help. AML projects from my professional work, and AI projects from a practice company.">
+<style>
+:root{color-scheme:light;--ink:#17211c;--soft:#4b5951;--main:#1f5b3f;--dark:#174831;--mist:#eef3f0;--line:#c9d3cd;--leaf:#8fd0ae;--pale:#d5e5dc;--warn:#7a4600;--r:10px;--tile:.9rem 0 .9rem 0}
+html{font-size:100%;-webkit-text-size-adjust:100%;accent-color:var(--main)}
+@media(min-width:1240px){html{font-size:106.25%}}
+*{box-sizing:border-box;min-width:0}::selection{background:var(--leaf);color:var(--ink)}
+body{margin:0;color:var(--ink);background:#fff;font:1rem/1.6 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;text-wrap:pretty;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{text-wrap:balance}
+h1{font-size:clamp(2rem,4vw,2.9rem);line-height:1.1;letter-spacing:-.022em;max-width:16em}h1:focus{outline:0}
+h2{font-size:clamp(1.55rem,2.8vw,2rem);line-height:1.2;letter-spacing:-.014em}
+h3,.h3{font-size:1.25rem;line-height:1.3;letter-spacing:-.005em}
+a{color:var(--main);text-underline-offset:.18em}img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid #b45309;outline-offset:3px;border-radius:4px}
+.in{width:100%;max-width:72rem;margin:0 auto;padding-inline:clamp(18px,4vw,40px)}
+.band{padding-block:clamp(2.6rem,5vw,4.4rem)}.mist{background:var(--mist)}.flat{padding-top:0}
+.lead{font-size:1.2rem;line-height:1.55;max-width:34em;margin-top:1.1rem}h2+.lead{margin-top:.6rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.5rem 1.4rem;border-radius:var(--r);background:var(--main);color:#fff;font-family:inherit;font-size:1rem;font-weight:600;line-height:1.3;text-decoration:none;border:1px solid var(--main);cursor:pointer}
+.btn:hover{background:var(--dark)}.row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.js .view{display:none}.js .view.on{display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2rem clamp(2rem,5vw,4rem)}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem clamp(1.4rem,3vw,2.6rem)}
+
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:.5rem 1.2rem;min-height:4rem;padding-block:.5rem}
+.me{margin-right:auto;color:var(--main);font-size:1.1rem;font-weight:700;text-decoration:none;white-space:nowrap;padding:.4rem 0}.me:hover{text-decoration:underline}
+nav ul{display:flex;gap:.3rem}nav li a{display:block;white-space:nowrap;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--ink);padding:.5rem .95rem;border-radius:var(--r)}
+nav li a:hover{background:var(--mist)}nav li a[aria-current]{background:var(--main);color:#fff}
+
+.mk{width:3rem;height:3rem;border-radius:var(--tile);display:grid;place-items:center;flex:none;font-weight:700;font-size:1.15rem;line-height:1}
+.mk svg{width:1.7rem;height:1.7rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mk.ai{background:var(--main);color:#fff}.mk.sw{background:var(--pale);color:var(--dark)}.mk.pp{background:#fff;color:var(--main);box-shadow:inset 0 0 0 2px var(--main)}
+.leafp{background:var(--main);color:#fff;border-radius:5rem 14px 5rem 14px;padding:clamp(2.2rem,4vw,3.2rem) clamp(1.5rem,4.5vw,3.6rem)}
+.leafp a{color:#fff}.leafp :focus-visible{outline-color:#ffd08a}.leafp .mk.ai{background:var(--leaf);color:#0f3322}.leafp .mk.pp{box-shadow:none}
+.leafp .btn{background:#fff;border-color:#fff;color:var(--main)}.leafp .btn:hover{background:var(--pale)}
+
+.hero{padding-block:clamp(2.4rem,4.4vw,4rem)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,4.5vw,4rem);align-items:center}
+.try p{margin-top:.4rem}.try form{display:flex;gap:.6rem;margin-top:1.1rem}
+.try input{flex:1;font:inherit;color:var(--ink);background:#fff;border:0;border-radius:var(--r);padding:.6rem 1rem;min-height:3rem;caret-color:var(--main)}.try input::placeholder{color:#5b6a61}
+.leafp.try form .btn{background:var(--leaf);border-color:var(--leaf);color:#0f3322}.leafp.try form .btn:hover{background:#a9dfc2}.btn:disabled{opacity:.65;cursor:default}
+.sugg{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.7rem}
+.sugg button{font:inherit;font-size:.92rem;line-height:1.35;text-align:left;color:#fff;background:transparent;border:1px solid var(--leaf);border-radius:var(--r);padding:.4rem .8rem;min-height:44px;cursor:pointer}.sugg button:hover{background:var(--dark)}
+.reply{margin-top:.9rem;background:#fff;color:var(--ink);border-radius:var(--r);padding:.8rem 1.1rem;min-height:4.4rem}.reply b{display:block}
+.try small{display:block;margin-top:.9rem;font-size:.9rem}
+
+.roles{margin-top:2rem}.roles h3{margin-top:1rem}.roles .who{font-weight:600;color:var(--main);margin-top:1rem}.roles .who+h3{margin-top:0}.roles p:last-child{margin-top:.35rem}
+.bring{margin-top:1.6rem}.bring li{display:grid;grid-template-columns:17rem minmax(0,1fr) 10rem;gap:.3rem 2rem;padding:1.3rem 0;border-top:1px solid var(--line);align-items:center}.bring li:first-child{border-top:2px solid var(--main)}.bring a{font-weight:600;white-space:nowrap}.doors{margin-top:1.8rem}.door{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.door .crop{height:15rem;overflow:hidden;padding:1.2rem 1.2rem 0;background:var(--mist)}.door .crop img{width:100%;border-radius:10px 10px 0 0;background:#fff;padding:1rem 1rem 0}
+.door div:last-child{padding:1.3rem 1.5rem 1.5rem;border-top:1px solid var(--line)}.door b{font-size:1.25rem;color:var(--main)}.door p{margin-top:.2rem}.door:hover{border-color:var(--main)}.door:hover b{text-decoration:underline}
+.small{margin-top:1.4rem}.small .door{border-color:var(--line)}.small .door div:last-child{border:0}
+
+.steps{margin-top:2.2rem}.steps li{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:0 1rem}.steps p{margin-top:.3rem}
+.n{width:2.6rem;height:2.6rem;border-radius:.8rem 0 .8rem 0;background:var(--main);color:#fff;font-weight:700;font-size:1.15rem;display:grid;place-items:center;flex:none}.leafp .n{background:#fff;color:var(--main)}
+
+.sys{margin-top:2rem}.grp{font-size:.95rem;font-weight:600;color:var(--soft);padding:.2rem 0 .3rem}.grp:not(:first-child){margin-top:1.1rem}
+.pick{display:block;text-decoration:none;color:var(--ink);font-weight:600;font-size:1.05rem;line-height:1.3;padding:.6rem 1rem;border-radius:var(--r)}
+.pick:hover{background:var(--mist)}.pick[aria-current]{background:var(--main);color:#fff}
+.js .app{display:none}.js .app.on{display:block}
+.app>h3{font-size:1.8rem;letter-spacing:-.012em}.app .part{color:var(--soft);font-size:.95rem}.app .what{font-size:1.2rem;line-height:1.5;margin-top:.5rem;max-width:34em}
+.fig{margin-top:1.4rem}.shot{display:block;width:100%;padding:1.2rem;border:1px solid var(--line);border-radius:14px;background:#fff;cursor:zoom-in}.shot:hover{border-color:var(--main)}.shot img{width:100%}
+figcaption{margin-top:.6rem;font-size:.95rem}figcaption span{color:var(--soft)}
+.split{margin-top:2rem}.split h4,.pn h4{margin:0;font-size:1.15rem;line-height:1.3}
+.split ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-top:1rem}.split b{display:block;margin-top:.7rem}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1.8rem}.pn div{border-radius:14px;padding:1.2rem 1.4rem;background:var(--mist)}.pn div+div{background:#fff6e2}.pn p{margin-top:.3rem}.pn h4{color:var(--main)}.pn div+div h4{color:var(--warn)}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:1.4rem}
+@media(min-width:1001px){.sys{display:grid;grid-template-columns:15.5rem minmax(0,1fr);grid-template-rows:repeat(11,auto) 1fr;gap:.15rem clamp(2rem,4vw,3.6rem)}.sys .item{display:contents}.grp,.pick{grid-column:1}.app{grid-column:2;grid-row:1/-1}}
+
+.chain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:2rem}
+.chain li{padding-right:1.6rem;position:relative}.chain li:not(:last-child):before{content:"";position:absolute;left:2.6rem;right:0;top:1.25rem;height:2px;background:var(--main)}.leafp .chain li:before{background:var(--leaf)}
+.chain .n{position:relative}.chain h3{margin-top:.9rem}.chain p{margin-top:.25rem}
+
+.vs>div{border-radius:14px;padding:1.3rem 1.5rem;border:1px solid var(--line)}.vs>div+div{border:2px solid var(--main);margin-top:1rem}.vs p{margin-top:.2rem}
+.loop li{border:2px solid var(--leaf);border-radius:14px;padding:1.2rem 1.4rem;position:relative}.loop p{margin-top:.3rem}.loop{margin-top:1.8rem}
+@media(min-width:861px){.loop li:not(:last-child):after{content:"";position:absolute;left:calc(100% + 2px);width:clamp(1.4rem,3vw,2.6rem);top:50%;height:2px;background:var(--leaf)}}
+.ret{position:relative;margin:0 16.6%;height:2.4rem;border:2px solid var(--leaf);border-top:0;border-radius:0 0 1.4rem 1.4rem}.ret svg{position:absolute;left:-10px;top:0;width:18px;height:12px;fill:none;stroke:var(--leaf);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.rept{text-align:center;margin-top:.8rem;font-weight:600}
+.dots{margin-top:.8rem}.dots li{padding-left:1.6rem;position:relative;margin-top:.5rem}.dots li:before{content:"";position:absolute;left:0;top:.5em;width:.7rem;height:.7rem;background:var(--main);border-radius:.4rem 0 .4rem 0}
+.sub{margin-top:clamp(2.2rem,4vw,3.4rem)}.qa{margin-top:1.8rem}.qa p{margin-top:.3rem}
+
+.ask{margin-top:1.2rem}.ask li{display:grid;grid-template-columns:6.2rem minmax(0,1fr) minmax(0,1.15fr);gap:.2rem 1.8rem;padding:1.4rem 0;border-top:1px solid var(--line);align-items:center}.ask li:first-child{border:0}
+.ask .w{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;font-size:.9rem;font-weight:600;color:var(--main)}.ask .h3{font-size:1.35rem}
+.no{margin-top:1.8rem}.no li{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}.no p{margin-top:.5rem}.no .now{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:1rem;align-items:start;padding-top:1rem}
+.tools{margin-top:1.4rem}.tools>div{display:grid;grid-template-columns:14rem minmax(0,1fr);gap:.8rem 2rem;padding:1.6rem 0;border-top:1px solid var(--line)}.tools>div:first-child{border-top:2px solid var(--main)}.tools h3{color:var(--main)}
+.tools dl{display:grid;gap:1.2rem;max-width:40em}.tools dt{font-weight:600;font-size:1.08rem}
+
+footer{background:var(--dark);color:#fff;padding-block:2.2rem}footer .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.4rem 3rem;align-items:center}
+footer p{font-size:.9rem;max-width:50em}footer a{color:#fff}footer .row{margin:0;gap:1.6rem}footer .row a{font-weight:600;padding:.6rem 0}footer :focus-visible{outline-color:#ffd08a}
+dialog{border:0;padding:0;border-radius:14px;width:min(1500px,96vw);max-width:none;max-height:94vh;color:var(--ink)}dialog::backdrop{background:#0d1f16cc}
+dialog[open]{display:flex;flex-direction:column}.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1rem;border-bottom:1px solid var(--line)}.bar p{font-weight:600}.pic{overflow:auto}.pic img{width:100%;min-width:860px}
+
+@media(max-width:1000px){nav{position:static}nav .in{flex-wrap:wrap}nav ul{width:100%;flex-wrap:wrap;gap:.4rem}nav li a{padding:.4rem .7rem;border:1px solid var(--line)}nav li a[aria-current]{border-color:var(--main)}
+.pick{border:1px solid var(--line);margin-top:.5rem;padding:.8rem 1rem}.pick[aria-current]{border-color:var(--main)}.app{padding:1rem 0 1.4rem}.app>h3{display:none}}
+@media(max-width:860px){.bring li{grid-template-columns:minmax(0,1fr)}.hero .in,.two,.three,footer .in{grid-template-columns:minmax(0,1fr)}.three{gap:1.8rem}
+.chain{grid-template-columns:minmax(0,1fr);gap:1.6rem}.chain li{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:0 1rem;padding:0}.chain h3{margin-top:.35rem}.chain p{grid-column:2}.chain .n{grid-row:1/3}.chain li:not(:last-child):before{left:1.2rem;right:auto;top:2.6rem;bottom:-1.6rem;width:2px;height:auto}
+.loop{gap:1rem}.ret{display:none}.rept{text-align:left}
+.roles li{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:0 1rem}.roles li>*{grid-column:2}.roles .mk{grid-column:1;grid-row:1/4}.roles .who{margin-top:0}
+.tools>div{grid-template-columns:minmax(0,1fr)}.no li+li{border-top:1px solid var(--leaf);padding-top:1.6rem}}
+@media(max-width:680px){nav ul{display:grid;grid-template-columns:1fr 1fr}nav li a{height:100%;white-space:normal;display:grid;place-items:center;text-align:center;line-height:1.25;min-height:46px}
+.leafp{border-radius:4rem 14px 4rem 14px}.try form{flex-direction:column}.lead,.app .what{font-size:1.12rem}
+.split ul{grid-template-columns:minmax(0,1fr)}.split li{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:0 1rem}.split li .mk{grid-row:1/3}.split b{margin:0}
+.pn,.tools dl{grid-template-columns:minmax(0,1fr)}.shot{padding:.8rem;overflow:hidden;max-height:17rem}.shot img{width:640px;max-width:none}.door .crop{height:11rem}
+.bring li{grid-template-columns:minmax(0,1fr)}.ask li{grid-template-columns:4.4rem minmax(0,1fr);align-items:start}.ask p{grid-column:2}.ask .w{grid-row:1/3}}
+.btn.quiet{background:#fff;color:var(--main)}.btn.quiet:hover{background:var(--mist)}
+.sides{margin-top:1.6rem}.side{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.6rem 1.8rem 1.8rem;text-decoration:none;color:var(--ink)}.side:hover{border-color:var(--main)}
+.side h3{font-size:1.5rem;color:var(--main)}.side .tag{font-size:.9rem;font-weight:600;color:var(--soft);margin-bottom:.7rem}.side .dots{margin-bottom:1.4rem}.side .go{margin-top:auto;align-self:flex-start;font-weight:600;color:var(--main);border:1px solid var(--main);border-radius:var(--r);padding:.55rem 1.2rem}.side:hover .go{background:var(--main);color:#fff}
+.why{max-width:44em;margin-top:1.8rem}
+.story{padding:2rem 0;border-top:1px solid var(--line)}.story:first-of-type{margin-top:2.2rem;border-top:2px solid var(--main)}.story h2{font-size:1.5rem}.story .qa{margin-top:1.1rem}.story .qa h3{font-size:1rem;color:var(--main)}.story .links{margin-top:1.1rem}
+.other{margin-top:1.6rem}.other li{border-top:2px solid var(--main);padding-top:1rem}.other p{margin-top:.35rem}
+.onpage{position:sticky;top:calc(4rem + 1px);z-index:4;background:var(--mist);border-bottom:1px solid var(--line)}.onpage .in{display:flex;gap:1.8rem}
+.onpage a{padding:.75rem 0 .6rem;border-bottom:3px solid transparent;font-size:.95rem;font-weight:600;line-height:1.3;color:var(--ink);text-decoration:none;white-space:nowrap}.onpage a:hover{color:var(--main);border-color:var(--leaf)}.onpage a[aria-current]{color:var(--main);border-color:var(--main)}
+@media(max-width:1000px){.onpage{top:0}}@media(max-width:680px){.onpage .in{gap:.5rem;justify-content:space-between}.onpage a{white-space:normal;font-size:.9rem}}
+.loop li{background:#fff}
+.hero .in.meet{grid-template-columns:19rem minmax(0,1fr);align-items:center}.face{width:100%;aspect-ratio:1;object-fit:cover;border-radius:5rem 14px 5rem 14px}
+.talk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.6rem 3rem;align-items:center}.ways{display:grid;gap:.7rem}.ways p{text-align:center;font-size:.95rem}.leafp .btn.line{background:transparent;color:#fff;border-color:var(--leaf)}.leafp .btn.line:hover{background:var(--dark)}
+@media(max-width:860px){.hero .in.meet,.talk{grid-template-columns:minmax(0,1fr)}.face{max-width:15rem}}
+.own{margin-top:1.6rem;background:var(--mist);border-radius:14px;padding:1.5rem 1.7rem}.own h3{font-size:1.15rem;margin-bottom:1rem}
+.o-chain{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,2.5fr);align-items:stretch;gap:.8rem}.own .o-cap{font-weight:600;margin-bottom:.7rem}
+.o-seen,.o-hid{padding:1rem 1.1rem 1.1rem;border-radius:12px;border:2px solid transparent;display:flex;flex-direction:column}.o-seen{padding-left:0;padding-right:0}.o-hid{border:2px dashed #7d9488}.o-seen .o-bx{flex:1}.o-chain>.o-by{padding-top:2.2rem}.o-pair{flex:1;display:grid;grid-template-columns:minmax(0,1.25fr) auto minmax(0,1fr);gap:.8rem}
+.o-by{align-self:center;font-size:.95rem;white-space:nowrap}.o-by::after{content:"";display:block;height:0;border-top:2px solid var(--main);margin-top:.2rem}
+.o-bx{background:#fff;border:2px solid var(--main);border-radius:10px;padding:.9rem 1rem;display:flex;flex-direction:column;justify-content:center;gap:.15rem}.o-bx.risk{border-color:#a65f00;background:#fff6e2}.o-bx em{font-style:normal;font-weight:600;color:var(--warn)}.o-bx.pers{background:var(--main);color:#fff}
+.own figcaption{margin-top:1rem}
+@media(max-width:860px){.o-chain,.o-pair{grid-template-columns:minmax(0,1fr)}.o-chain .o-by{justify-self:center;padding:0}.o-seen{padding:0}}
+
+.nb{white-space:nowrap}.hero h1{font-size:clamp(2rem,3.6vw,2.65rem)}
+.bring li{grid-template-columns:3rem 16rem minmax(0,1fr) 10rem}.side .mk{margin-bottom:1rem}
+#view-aml .story{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:0 1.2rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.8rem 2rem;margin-top:1.4rem}
+#view-aml .story>*:not(.mk):not(h2){grid-column:1/-1}#view-aml .story h2{font-size:1.5rem}#view-aml .story:first-of-type{margin-top:0}#view-aml>.hero .in,#view-ai>.hero .in{grid-template-columns:minmax(0,46rem)}#view-aml .mist+.flat{padding-top:clamp(2.6rem,5vw,4.4rem)}
+@media(max-width:860px){.bring li{grid-template-columns:3rem minmax(0,1fr)}.bring li>p,.bring li>a{grid-column:2}#view-aml .story{padding:1.3rem 1.2rem}}
+
+#view-home>.hero,#view-aml>.hero,#view-ai>.hero,#view-about>.hero{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20750%20600%22%20width%3D%22750%22%20height%3D%22600%22%3E%3Cpath%20d%3D%22M8%2064.28Q8%208%2064.28%208H142V85.72Q142%20142%2085.72%20142H8Z%22%20fill%3D%22%231b5439%22/%3E%3Cpath%20d%3D%22M158%2064.28Q158%208%20214.28%208H292V85.72Q292%20142%20235.72%20142H158Z%22%20fill%3D%22none%22%20stroke%3D%22%232f7a56%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M458%2064.28Q458%208%20514.28%208H592V85.72Q592%20142%20535.72%20142H458Z%22%20fill%3D%22%23226746%22/%3E%3Cpath%20d%3D%22M608%2064.28Q608%208%20664.28%208H742V85.72Q742%20142%20685.72%20142H608Z%22%20fill%3D%22%231b5439%22/%3E%3Cpath%20d%3D%22M8%20214.28Q8%20158%2064.28%20158H142V235.72Q142%20292%2085.72%20292H8Z%22%20fill%3D%22none%22%20stroke%3D%22%232f7a56%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M308%20214.28Q308%20158%20364.28%20158H442V235.72Q442%20292%20385.72%20292H308Z%22%20fill%3D%22%231b5439%22/%3E%3Cpath%20d%3D%22M458%20214.28Q458%20158%20514.28%20158H592V235.72Q592%20292%20535.72%20292H458Z%22%20fill%3D%22none%22%20stroke%3D%22%232f7a56%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M608%20214.28Q608%20158%20664.28%20158H742V235.72Q742%20292%20685.72%20292H608Z%22%20fill%3D%22%23226746%22/%3E%3Cpath%20d%3D%22M158%20364.28Q158%20308%20214.28%20308H292V385.72Q292%20442%20235.72%20442H158Z%22%20fill%3D%22%23226746%22/%3E%3Cpath%20d%3D%22M308%20364.28Q308%20308%20364.28%20308H442V385.72Q442%20442%20385.72%20442H308Z%22%20fill%3D%22none%22%20stroke%3D%22%232f7a56%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M608%20364.28Q608%20308%20664.28%20308H742V385.72Q742%20442%20685.72%20442H608Z%22%20fill%3D%22%231b5439%22/%3E%3Cpath%20d%3D%22M8%20514.28Q8%20458%2064.28%20458H142V535.72Q142%20592%2085.72%20592H8Z%22%20fill%3D%22%23226746%22/%3E%3Cpath%20d%3D%22M308%20514.28Q308%20458%20364.28%20458H442V535.72Q442%20592%20385.72%20592H308Z%22%20fill%3D%22%231b5439%22/%3E%3Cpath%20d%3D%22M458%20514.28Q458%20458%20514.28%20458H592V535.72Q592%20592%20535.72%20592H458Z%22%20fill%3D%22%231b5439%22/%3E%3C/svg%3E") right center/auto 100% no-repeat,var(--main);color:#fff}
+.hero .btn{background:#fff;border-color:#fff;color:var(--main)}.hero .btn.quiet{background:var(--main);color:#fff;border-color:var(--leaf)}
+.hero .leafp.try{background:#fff;color:var(--ink)}.hero .try input{border:1px solid #7b8a81}.hero .leafp.try form .btn{background:var(--main);border-color:var(--main);color:#fff}
+.hero .sugg button{color:var(--main);border-color:var(--main)}.hero .sugg button:hover{background:var(--mist)}.hero .reply{background:var(--mist)}.hero .leafp.try a{color:var(--main)}
+#view-home>.hero{background-size:50% auto;background-position:right top;background-repeat:repeat-y}
+#view-about .flat{padding-top:clamp(2.6rem,5vw,4.4rem)}#view-about .talk{background:#fff;color:var(--ink);border:2px solid var(--main)}#view-about .talk .btn{background:var(--main);color:#fff;border-color:var(--main)}#view-about .talk .btn:hover{background:var(--dark)}#view-about .talk .btn.line{background:#fff;color:var(--main)}#view-about .talk .btn.line:hover{background:var(--mist)}#view-about .talk :focus-visible{outline-color:#b45309}.hero :focus-visible{outline-color:#ffd08a}.hero .try :focus-visible{outline-color:#b45309}
+.hero .btn:hover{background:var(--pale)}.hero .btn.quiet:hover{background:var(--dark)}
+@media(max-width:860px){#view-home>.hero,#view-aml>.hero,#view-ai>.hero,#view-about>.hero{background-image:none}}
+.side{border-top:5px solid var(--main)}
+.hero .try input{border:2px solid var(--main);min-height:3.4rem}.hero .try form .btn{min-height:3.4rem}
+.try .or{margin-top:1.2rem;font-size:.95rem;font-weight:600}.sugg{margin-top:.5rem}
+.hero .sugg button{background:var(--pale);border:0;border-radius:2rem;color:var(--dark);padding:.4rem 1.1rem;font-weight:600}.hero .sugg button:hover{background:#bcd6c8}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<nav aria-label="Pages"><div class="in">
+<a class="me" href="#home">Jenoz Blesson Amos</a>
+<ul><li><a href="#aml">AML projects</a></li><li><a href="#ai">AI projects</a></li><li><a href="#about">About me</a></li></ul>
+</div></nav>
+
+<main>
+<div class="view on" id="view-home">
+  <div class="hero"><div class="in">
+    <div>
+      <h1 tabindex="-1">I improve <span class="nb">anti-money</span> laundering controls, and I know where AI can help</h1>
+      <p class="lead">I'm Jenoz. For over six years I have worked on change projects in financial services, most recently on anti-money laundering (AML). I also set up a whole practice company to test where AI can safely help with this kind of work.</p>
+      <div class="row"><a class="btn" href="#aml">See AML projects</a><a class="btn quiet" href="#ai">See AI projects</a></div>
+    </div>
+    <div class="leafp try" role="group" aria-labelledby="tryh">
+      <h2 id="tryh">Try my AI model</h2>
+      <p>I trained this small model from zero. Ask it about UK anti-money laundering (AML) rules.</p>
+      <form id="ask-form"><input id="ask-box" type="text" maxlength="200" autocomplete="off" aria-label="Your question about UK AML rules" placeholder="Type a question about UK AML"><button class="btn" id="ask-send" type="submit">Ask</button></form>
+      <p class="or" id="orp">Or choose a question:</p><div class="sugg" id="ask-suggest" role="group" aria-labelledby="orp"><button type="button">What is customer due diligence?</button><button type="button">What is ongoing monitoring?</button></div>
+      <div class="reply" id="ask-reply" aria-live="polite">The answer appears here. The first one takes a moment, because the model (21 MB) loads into your browser.</div>
+      <small>It can be wrong. Your question stays on your device. <a href="https://jenozblesson-dev.github.io/AI-UK-AML/" target="_blank" rel="noopener">Open the model on its own page</a></small>
+    </div>
+  </div></div>
+    <section class="band mist"><div class="in">
+    <h2>Two sides of my work</h2>
+    <div class="two sides">
+      <a class="side" href="#aml"><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>AML projects</h3><p class="tag">My professional work</p><p>I close gaps in anti-money laundering controls at a regulated financial group.</p><ul class="dots"><li>Fixed the gaps that an outside review found</li><li>Made sure the real owners behind companies are checked</li><li>Designed onboarding that is fast and still safe</li></ul><span class="go">See AML projects</span></a>
+      <a class="side" href="#ai"><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="2.5"/><path d="M12 8V4M9.5 13v1M14.5 13v1"/></svg></span><h3>AI projects</h3><p class="tag">My own practice company</p><p>I test what AI can do in the same kind of work, and where it must stop.</p><ul class="dots"><li>Tried AI in eight systems of one company</li><li>Put an AI agent to work on complaints</li><li>Took AI out of three jobs where it failed</li></ul><span class="go">See AI projects</span></a>
+    </div>
+    <p class="lead why"><b>Why both?</b> AML work is full of reading, checking and judging. I know that work from the inside, so I can tell where AI will help with it, and where a person must decide.</p>
+  </div></section>
+  <section class="band"><div class="in">
+    <h2>What I bring to a team</h2>
+    <ul class="bring">
+      <li><span class="mk sw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>AML controls that hold up</h3><p>I have taken AML fixes from an outside review's findings to working controls, ahead of the regulator's date.</p><a href="#aml">See AML projects</a></li>
+      <li><span class="mk sw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19V9M12 19V5M19 19v-7"/></svg></span><h3>Experience of real change projects</h3><p>Over six years of change in pensions, investments and insurance. I know how daily work really runs.</p><a href="#about">About me</a></li>
+      <li><span class="mk sw" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M15 9l-2 4-4 2 2-4z"/></svg></span><h3>A clear view of where AI fits</h3><p>I have tried AI in eight systems of one company, so I can show a team which jobs to give to AI, and which to leave.</p><a href="#ai">See AI projects</a></li>
+      <li><span class="mk sw" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6"/></svg></span><h3>AI that is safe to use</h3><p>For every job, I set what AI does, what software checks and what a person decides.</p><a href="#learned">See my lessons</a></li>
+    </ul>
+  </div></section>
+</div>
+
+<div class="view" id="view-aml">
+  <section class="hero"><div class="in">
+    <div><h1 tabindex="-1">AML projects from my professional work</h1>
+    <p class="lead">I work at a regulated life, investment and pensions group. Anti-money laundering (AML) means making sure that a client is who they say, and that their money is honest. I can't show the systems, so I describe each project in plain words.</p>
+    </div></div></section>
+  <section class="band mist"><div class="in">
+    <article class="story"><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h2>Fixing AML controls after an outside review</h2>
+      <div class="three qa"><div><h3>The problem</h3><p>An outside review found gaps in the company's AML controls. The regulator set a date to fix them.</p></div><div><h3>What I did</h3><p>There was no project manager, so I ran the work myself. I turned each finding into clear requirements, planned the timeline and followed every developer through to delivery.</p></div><div><h3>What changed</h3><p>Every fix went live ahead of the regulator's date. For example, a group of pension trusts had been left out of sanctions checks. They are now checked like every other client.</p></div></div>
+      <p class="links"><a href="#aml-checks">See how I tried AI on AML checks</a></p></article>
+    <article class="story"><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/><circle cx="6" cy="18.5" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/></svg></span><h2>Checking the real owners behind companies and trusts</h2>
+      <div class="three qa"><div><h3>The problem</h3><p>A company or a trust can have several layers of owners. The client system held them as one flat list, so an owner could be missed in the checks.</p></div><div><h3>What I did</h3><p>I paused the design and worked with the architects on a structure that holds every layer. I defined which details are required, and checked the result after release.</p></div><div><h3>What changed</h3><p>Every owner behind a company or trust is now sent for sanctions checks, and no client record is created without them.</p></div></div>
+      <figure class="own"><h3>Who really owns this client?</h3>
+        <div class="o-chain">
+          <div class="o-seen"><p class="o-cap">What you see first</p><div class="o-bx"><b>The new client</b><span>A company in the UK</span></div></div>
+          <p class="o-by">owned by</p>
+          <div class="o-hid"><p class="o-cap">Hidden behind it</p><div class="o-pair"><div class="o-bx risk"><b>A company in another country</b><span>It is the shareholder and the director</span><em>Higher risk</em></div><p class="o-by">owned by</p><div class="o-bx pers"><b>A person</b><span>The ultimate beneficial owner</span></div></div></div>
+        </div>
+        <figcaption>Every layer has to be found and checked, not only the first one. This is a simplified example, not a real client.</figcaption></figure>
+      <p class="links"><a href="#onboarding">See how I tried AI on client onboarding</a></p></article>
+    <article class="story"><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h11M12 4l3 3-3 3M4 17h16M17 14l3 3-3 3"/></svg></span><h2>Onboarding that is fast and still safe</h2>
+      <div class="three qa"><div><h3>The problem</h3><p>The marketing team wanted new clients to join quickly. The compliance team wanted full checks on every applicant.</p></div><div><h3>What I did</h3><p>I designed one way in with two speeds, and took both teams through it.</p></div><div><h3>What changed</h3><p>Both teams agreed the design. Standard applicants move quickly, and complex trusts go to a person for full checks.</p></div></div>
+      <p class="links"><a href="#learned">See how I decide what a person must check</a></p></article>
+    <article class="story"><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M9 13h6M9 17h3"/></svg></span><h2>Asking for less client data</h2>
+      <div class="three qa"><div><h3>The problem</h3><p>Before a move to a new system, the compliance team asked to record a second home address for every client.</p></div><div><h3>What I did</h3><p>I checked the client data first. Hardly any client had a second address, and the new system couldn't hold one.</p></div><div><h3>What changed</h3><p>Compliance approved a simpler design, and the move to the new system became smaller.</p></div></div>
+      <p class="links"><a href="#ai">See the same habit in my AI projects</a></p></article>
+  </div></section>
+  <section class="band flat"><div class="in"><div class="leafp">
+    <h2>Why I also work with AI</h2>
+    <p class="lead">AML work is full of reading, checking and judging. I wanted to know which of these AI can safely take over, so I set up a practice company and tested it.</p>
+    <div class="row"><a class="btn" href="#ai">See AI projects</a></div>
+  </div></div></section>
+  <section class="band flat"><div class="in">
+    <h2>Other change projects</h2>
+    <p class="lead">My other work in financial services, beyond AML.</p>
+    <ul class="three other">
+      <li><h3>Fair treatment of customers</h3><p>For a UK wealth platform, I reviewed 14 customer journeys and about 30 letters against the FCA's Consumer Duty, ready for its start date.</p></li>
+      <li><h3>Moving 85,000 policies</h3><p>I mapped and checked the data of 85,000 life policies moving to a new system. Every check passed on the day of the move.</p></li>
+      <li><h3>A new UK product</h3><p>I wrote the business case and the product description for a new UK investment product. The board and six business teams approved them.</p></li>
+    </ul>
+  </div></section>
+</div>
+
+<div class="view" id="view-ai">
+  <div class="onpage" role="navigation" aria-label="Parts of this page"><div class="in"><a href="#company">The practice company</a><a href="#examples">My AI agent</a><a href="#learned">What I learned</a></div></div>
+  <section class="hero" id="sec-company"><div class="in">
+    <div><h1 tabindex="-1">I set up a practice company to try AI in real work</h1>
+    <p class="lead">Fernhaven Wealth is a made-up pensions and investments company with eight systems. In each system I gave AI a job, checked the result, and decided what AI should and shouldn't do.</p></div></div></section>
+  <section class="band"><div class="in">
+    <h2>How I set it up</h2>
+    <ol class="three steps" style="margin-top:1.4rem">
+      <li><span class="n">1</span><div><h3>Collected public documents</h3><p>UK rules on pensions, savings, complaints and money laundering that anyone can read.</p></div></li>
+      <li><span class="n">2</span><div><h3>Turned them into company documents</h3><p>27 documents for Fernhaven, such as its procedures, charges and policies.</p></div></li>
+      <li><span class="n">3</span><div><h3>Created the apps and tried AI</h3><p>The apps follow those documents. In each one, I gave AI a job and checked the result.</p></div></li>
+    </ol>
+  </div></section>
+  <section class="band mist"><div class="in">
+    <h2>How I split every job</h2>
+    <p class="lead">In every system, I decided who does which part of the work.</p>
+    <ul class="three roles"><li><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v3M7.5 7h9A2.5 2.5 0 0 1 19 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 16.5v-7A2.5 2.5 0 0 1 7.5 7zM9.5 12v1.5M14.5 12v1.5M2.5 12v2.5M21.5 12v2.5"/><circle cx="12" cy="3" r=".8"/></svg></span><p class="who">AI</p><h3>Reads and prepares</h3><p>Forms, emails, complaint letters and long documents.</p></li><li><span class="mk sw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6.5l1.6 1.6L8.6 5M4 13l1.6 1.6 3-3.1M4 19.5l1.600 1.600 3-3.100M12 6.5h8M12 13h8M12 19.5h8"/></svg></span><p class="who">Ordinary software</p><h3>Counts and checks</h3><p>Dates, money and name checks need the same answer every time.</p></li><li><span class="mk pp" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21c.6-4.600 3.800-7 8-7s7.400 2.400 8 7"/></svg></span><p class="who">A person</p><h3>Decides when there is doubt</h3><p>Sending money, accepting a risky client, or answering an unhappy one.</p></li></ul>
+  </div></section>
+<section class="band"><div class="in">
+    <h2 id="sysh">The eight systems</h2>
+    <p class="lead">Choose a system to see what it does and what AI does in it.</p>
+    <div class="sys" id="systems"></div>
+  </div></section>
+  <section class="band mist"><div class="in"><div>
+    <h2>How the apps work together</h2>
+    <p class="lead">The apps pass information to each other. For example, this is what happens when a client asks to take money out:</p>
+    <ol class="chain">
+      <li><span class="n">1</span><h3>Client portal</h3><p>The client asks for the money.</p></li>
+      <li><span class="n">2</span><h3>Policy admin</h3><p>The software checks the request, and a person approves it.</p></li>
+      <li><span class="n">3</span><h3>Payments</h3><p>A person releases the payment to a practice bank.</p></li>
+      <li><span class="n">4</span><h3>CRM</h3><p>Staff see what happened on the client's page.</p></li>
+    </ol>
+    <p style="margin-top:1.8rem">Only the company assistant works on its own.</p>
+  </div></div></section>
+  <section class="band" id="sec-examples"><div class="in two" style="align-items:center">
+    <div><h2>My AI agent investigates complaints</h2>
+    <p class="lead">A chat assistant answers one question. An agent gets a goal and works through it step by step. Mine investigates client complaints in my practice company, so that a person can decide.</p></div>
+    <div class="vs"><div><h2 class="h3">A chat assistant</h2><p>You ask a question. It gives one answer and stops.</p></div><div><h2 class="h3">An AI agent</h2><p>You give it a goal. It chooses its own steps, uses the company's records, and goes on until the work is ready.</p></div></div>
+  </div></section>
+  <section class="band mist"><div class="in"><div>
+    <h2>How my agent works</h2>
+    <p class="lead">Its goal: find out what happened, and get the complaint ready to decide.</p>
+    <ol class="three loop">
+      <li><h3>Plan</h3><p>It decides what to look at next, from a list of steps that I allow.</p></li>
+      <li><h3>Do</h3><p>It opens payments, charges or calls, looks up a company rule, or asks the client.</p></li>
+      <li><h3>Check</h3><p>It reads what came back, and decides if anything is still missing.</p></li>
+    </ol>
+    <div class="ret" aria-hidden="true"><svg viewBox="0 0 18 12"><path d="M2 10l7-8 7 8"/></svg></div>
+    <p class="rept">It repeats this until the case is ready, with 10 steps at most.</p>
+  </div></div></section>
+  <section class="band"><div class="in">
+    <h2>One real run</h2>
+    <p class="lead">A client's payment came two days late, and nobody called back. The agent took four steps:</p>
+    <ol class="chain">
+      <li><span class="n">1</span><h3>Looked at the payments</h3><p>The payment was approved in time, but went out two days late.</p></li>
+      <li><span class="n">2</span><h3>Looked at the calls</h3><p>A call back was promised and never made.</p></li>
+      <li><span class="n">3</span><h3>Asked the client</h3><p>It asked for the date. This question wasn't really needed.</p></li>
+      <li><span class="n">4</span><h3>Finished</h3><p>It suggested accepting the complaint, with proof.</p></li>
+    </ol>
+    <figure class="fig" style="margin-top:2.4rem"><button class="shot" type="button" data-full="img/agent-steps.webp" data-title="The agent's own record of these four steps, with its reason for each one."><img src="img/agent-steps.webp" width="2183" height="978" loading="lazy" alt="A table with the four steps the agent chose, its reason for each, and what each step gave"></button><figcaption>The agent's own record of these four steps, with its reason for each one. <span>Select the picture to make it larger.</span></figcaption></figure>
+    <div class="two sub">
+      <div><h3>The limits I gave it</h3><ul class="dots"><li>It never chooses an amount of money. Software works it out.</li><li>It may close only simple cases without a payment, and a manager checks samples.</li><li>A person decides every other case.</li></ul></div>
+      <div><h3>What I learned</h3><ul class="dots"><li>An agent is good at collecting proof.</li><li>It is weaker at judging who is right, so it needs clear limits.</li></ul><p class="links"><a href="https://github.com/jenozblesson-dev/AI-Complaints-Agent" target="_blank" rel="noopener">See this app on GitHub</a></p></div>
+    </div>
+  </div></section>
+    <section class="band mist" id="sec-learned"><div class="in">
+    <h2>Five questions I ask before giving a job to AI</h2>
+    <p class="lead">Trying AI in eight systems gave me these questions. I would ask them in any company, not only in finance.</p>
+    <ol class="ask"><li><span class="w"><span class="mk pp" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21c.6-4.600 3.800-7 8-7s7.400 2.400 8 7"/></svg></span>A person</span><h2 class="h3">What happens if AI gets it wrong?</h2><p>If the mistake is small and easy to fix, AI can do the job. If it is serious, a person checks first.</p></li><li><span class="w"><span class="mk sw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6.5l1.6 1.6L8.6 5M4 13l1.6 1.6 3-3.1M4 19.5l1.600 1.600 3-3.100M12 6.5h8M12 13h8M12 19.5h8"/></svg></span>Software</span><h2 class="h3">Must the answer be the same every time?</h2><p>Then use ordinary software. AI can answer the same question in different ways.</p></li><li><span class="w"><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v3M7.5 7h9A2.5 2.5 0 0 1 19 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 16.5v-7A2.5 2.5 0 0 1 7.5 7zM9.5 12v1.5M14.5 12v1.5M2.5 12v2.5M21.5 12v2.5"/><circle cx="12" cy="3" r=".8"/></svg></span>AI</span><h2 class="h3">Can a person see where the answer came from?</h2><p>AI should show its proof, so that checking is quick.</p></li><li><span class="w"><span class="mk pp" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21c.6-4.600 3.800-7 8-7s7.400 2.400 8 7"/></svg></span>A person</span><h2 class="h3">Who is responsible for the decision?</h2><p>AI can prepare it. A named person still answers for it.</p></li><li><span class="w"><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v3M7.5 7h9A2.5 2.5 0 0 1 19 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 16.5v-7A2.5 2.5 0 0 1 7.5 7zM9.5 12v1.5M14.5 12v1.5M2.5 12v2.5M21.5 12v2.5"/><circle cx="12" cy="3" r=".8"/></svg></span>AI</span><h2 class="h3">What should AI never see?</h2><p>Some details should stay away from AI. In my payments app, it never sees a full bank account number.</p></li></ol>
+  </div></section>
+  <section class="band"><div class="in"><div class="leafp">
+    <h2>Where I decided not to use AI</h2>
+    <p class="lead">I tried AI in these three jobs and took it out again. Knowing where not to use AI is part of knowing AI.</p>
+    <ul class="three no"><li><h3>Answering clients by itself</h3><p>Too many answers were wrong.</p><p class="now"><span class="mk pp" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21c.6-4.600 3.800-7 8-7s7.400 2.400 8 7"/></svg></span><span>Now clients choose from fixed answers, or a person replies.</span></p></li><li><h3>Filling in a form from one sentence</h3><p>It got some of the details wrong.</p><p class="now"><span class="mk pp" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21c.6-4.600 3.800-7 8-7s7.400 2.400 8 7"/></svg></span><span>Now the client fills in a short form.</span></p></li><li><h3>Explaining figures in its own words</h3><p>The explanation didn't always fit the figure.</p><p class="now"><span class="mk sw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6.5l1.6 1.6L8.6 5M4 13l1.6 1.6 3-3.1M4 19.5l1.600 1.600 3-3.100M12 6.5h8M12 13h8M12 19.5h8"/></svg></span><span>Now the software shows how it worked out each figure.</span></p></li></ul>
+  </div></div></section>
+</div>
+
+<div class="view" id="view-about">
+  <section class="hero"><div class="in meet">
+    <img class="face" src="img/jenoz.webp" width="400" height="400" alt="Jenoz Blesson Amos, smiling, in a light sweatshirt">
+    <div><h1 tabindex="-1">About me</h1>
+    <p class="lead">I work on change projects in financial services: anti-money laundering, pensions, investments and insurance. I have done this for over six years, and I hold an International MBA from Queen's University Belfast.</p>
+    <p class="lead">I learn best by trying things for real. When I wanted to understand AI, reading about it wasn't enough, so I set up a whole company to try it in.</p></div>
+  </div></section>
+  <section class="band flat"><div class="in"><div class="leafp talk">
+    <div><h2>Let's talk about AML and AI</h2><p class="lead">I'm happy to walk you through anything here, including the parts that didn't work. I also post on LinkedIn about work, AI and what I'm learning.</p></div>
+    <div class="ways"><a class="btn" href="mailto:jenoz.blesson@gmail.com" title="jenoz.blesson@gmail.com">Email me</a><a class="btn line" href="https://www.linkedin.com/in/jenoz-blesson/" target="_blank" rel="noopener">Find me on LinkedIn</a></div>
+  </div></div></section>
+  <section class="band mist"><div class="in">
+    <h2>The AI tools I use</h2>
+    <div class="tools">
+      <div><h3>At work</h3><dl><div><dt>Microsoft Copilot</dt><dd>I use it every day for analysis and drafting. I also ran a session to show my team how to use it well.</dd></div><div><dt>Work IQ</dt><dd>I use it to find information in documents across the organisation.</dd></div></dl></div>
+      <div><h3>In my own time</h3><dl><div><dt>ChatGPT and Claude</dt><dd>I give them the same tasks, to compare how different AI tools think and where each one is strong.</dd></div><div><dt>Open models, such as Gemma and Qwen</dt><dd>I find open models on Hugging Face, where many new ones appear, and run them on my own laptop with Ollama. Gemma reads and writes in my practice company, and Qwen searches documents by meaning.</dd></div><div><dt>New AI models</dt><dd>When a new model comes out, I try it on the same work to see what it can really do. For example, a larger Gemma was much slower, and hardly better for my tasks.</dd></div><div><dt>My own small model</dt><dd>I trained it from zero, to understand how AI learns. <a href="#home">Try it on the front page</a></dd></div></dl></div>
+    </div>
+  </div></section>
+</div>
+</main>
+
+<footer><div class="in">
+  <p>The AI projects are my own work, done outside my job. Fernhaven Wealth, its clients and its data are made up. The AML projects describe my professional work in general words, without confidential details. Nothing here is legal advice. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.</p>
+  <div class="row"><a href="mailto:jenoz.blesson@gmail.com">Email</a><a href="https://www.linkedin.com/in/jenoz-blesson/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/jenozblesson-dev" target="_blank" rel="noopener">GitHub</a></div>
+</div></footer>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="bar"><p id="viewer-title"></p><button class="btn" id="viewer-close" type="button">Close</button></div><div class="pic"><img id="viewer-img" alt=""></div></dialog>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const MARK = {"ai": "<span class=\"mk ai\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 4v3M7.5 7h9A2.5 2.5 0 0 1 19 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 16.5v-7A2.5 2.5 0 0 1 7.5 7zM9.5 12v1.5M14.5 12v1.5M2.5 12v2.5M21.5 12v2.5\"/><circle cx=\"12\" cy=\"3\" r=\".8\"/></svg></span>", "sw": "<span class=\"mk sw\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 6.5l1.6 1.6L8.6 5M4 13l1.6 1.6 3-3.1M4 19.5l1.6 1.6 3-3.1M12 6.5h8M12 13h8M12 19.5h8\"/></svg></span>", "pp": "<span class=\"mk pp\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"7.5\" r=\"4\"/><path d=\"M4 21c.6-4.6 3.8-7 8-7s7.4 2.4 8 7\"/></svg></span>"};
+  // The eight systems. Fixed text written for this page. img is the readable part, full is the whole screen.
+  const SYSTEMS = [
+    {group:"When a client joins", id:"onboarding", name:"Client onboarding", part:"Part of the CRM app", repo:"AI-CRM", img:"s-onboarding", full:"onboarding", cap:"How far a new client has come, step by step.",
+      what:"Takes a new client from the application form to an open account.",
+      ai:"Reads the form and the papers, and lists what is missing", sw:"Keeps track of every paper and sends reminders", pp:"Checks every scan, and accepts the client",
+      good:"It read clear forms and PDFs well, so staff didn't have to type them in.", bad:"It misread some scans, photos and handwriting."},
+    {id:"aml-checks", name:"AML checks", part:"Anti-money laundering checks, part of the policy admin app", repo:"AI-Policy-Admin", img:"s-aml", full:"aml-review", cap:"A possible match with the sanctions list comes first.",
+      what:"Checks who a client is, and if their money comes from an honest source.",
+      ai:"Reads the client's papers and prepares the review", sw:"Compares names with the sanctions list and adds up the risk", pp:"Judges the source of the money, and decides every case with a doubt",
+      good:"It prepared a complete review, with proof for each finding.", bad:"It couldn't judge well if the story behind a client's money made sense."},
+    {group:"While they are a client", id:"crm", name:"CRM", part:"The client record that staff use every day", repo:"AI-CRM", img:"s-crm", full:"crm", cap:"Staff see first who needs a call today.",
+      what:"Keeps one page for each client, with their details, papers, calls and open tasks.",
+      ai:"Reads papers, prepares notes and understands typed questions", sw:"Finds the clients and counts them", pp:"Confirms every note",
+      good:"Staff can ask \"Who is still waiting for a call back?\" and get a list of clients.", bad:"Its notes were less reliable, and it sometimes misunderstood a question."},
+    {id:"policy-admin", name:"Policy admin", part:"The system that holds the accounts", repo:"AI-Policy-Admin", img:"s-policy", full:"policy-admin", cap:"The client's words on top, and the details of the request below.",
+      what:"Holds each client's pension or investment account, its value, its charges and every withdrawal.",
+      ai:"Reads a request from a phone note, an email or a letter", sw:"Does the sums and 10 checks", pp:"Approves every payment",
+      good:"It picked out who is asking, how much they want and from which account.", bad:"It can misread a request, so the client's own words always stay beside it."},
+    {id:"payments", name:"Payments", part:"Money in and money out", repo:"AI-Payments", img:"s-payments", full:"payments", cap:"Two clients fit this money, so AI suggests neither.",
+      what:"Checks every payment before it leaves, and matches the bank's list with the company's records.",
+      ai:"Suggests who sent money when the client number is missing", sw:"Checks every payment 7 times and matches the bank's list", pp:"Confirms the client and releases every payment",
+      good:"It usually named the right client, and gave its reason.", bad:"Now and then it named the wrong one."},
+    {id:"client-portal", name:"Client portal", part:"The website that clients use", repo:"AI-Client-Portal", img:"s-portal", full:"client-portal", cap:"A client sees the value of a pension, and how far a request is.",
+      what:"Lets clients see their money, ask for a payment and write to the company.",
+      ai:"Marks messages that may be urgent", sw:"Shows the values and costs, and takes requests", pp:"Reads and answers every message",
+      good:"It found most of the messages about danger or a hard time.", bad:"It missed clients who were being pressured by a caller to move money."},
+    {group:"When someone needs an answer", id:"complaints", name:"Complaints AI agent", part:"An AI agent, in a trial version", repo:"AI-Complaints-Agent", img:"s-complaints", full:"complaint-outcome", cap:"The agent's suggestion, with proof for each reason.",
+      what:"Finds out what went wrong for a client, and prepares the complaint for a decision.",
+      ai:"Plans its own steps, collects the proof and drafts the letter", sw:"Works out the deadlines and the money", pp:"Decides every case that isn't simple",
+      good:"It found the right records and showed its proof.", bad:"It sometimes suggested the wrong result, or mixed up the type of complaint.", more:["#examples","See how the agent works"]},
+    {id:"assistant", name:"Company assistant", part:"A separate app for staff questions", repo:"AI-RAG-Assistant", img:"s-assistant", full:"assistant", cap:"An answer about a yearly charge, with its source.",
+      what:"Answers staff questions about company rules, from the 27 company documents.",
+      ai:"Searches the documents and writes a short answer", sw:"Hides documents that the person may not open, and works out charges", pp:"Opens the source to check the answer",
+      good:"It answered in plain English and showed the lines it used.", bad:"It was sometimes wrong, or left something out."}
+  ];
+  const part = (mark, name, text) => `<li>${MARK[mark]}<b>${name}</b><p>${text}</p></li>`;
+  $("systems").innerHTML = SYSTEMS.map((s, i) => { const next = SYSTEMS[(i + 1) % SYSTEMS.length]; return `${s.group ? `<p class="grp">${s.group}</p>` : ""}<div class="item"><a class="pick" href="#${s.id}">${s.name}</a>
+<article class="app" id="app-${s.id}"><h3>${s.name}</h3><p class="part">${s.part}</p><p class="what">${s.what}</p>
+<figure class="fig"><button class="shot" type="button" data-full="img/${s.full}.webp" data-title="${s.name}"><img src="img/${s.img}.webp" loading="lazy" alt="${s.cap}"></button><figcaption>${s.cap} <span>Select the picture to see the whole screen.</span></figcaption></figure>
+<div class="split"><h4>How I split the work</h4><ul>${part("ai", "AI", s.ai)}${part("sw", "Software", s.sw)}${part("pp", "A person", s.pp)}</ul></div>
+<div class="pn"><div><h4>Where AI helped</h4><p>${s.good}</p></div><div><h4>Where it fell short</h4><p>${s.bad}</p></div></div>
+<p class="links">${s.more ? `<a href="${s.more[0]}">${s.more[1]}</a>` : ""}<a href="#${next.id}">Next system: ${next.name}</a><a href="https://github.com/jenozblesson-dev/${s.repo}" target="_blank" rel="noopener">See this app on GitHub</a></p></article></div>`; }).join("");
+  // Pages. Each page and each system has its own address, such as #about or #payments.
+  const PAGES = {home:"", aml:"AML projects", ai:"AI projects", about:"About me"};
+  const PARTS = ["company", "examples", "learned"];
+  const isSystem = id => SYSTEMS.some(s => s.id === id);
+  let shown = "home";
+  // Everything that stays at the top of the screen while the AI page scrolls.
+  const strip = document.querySelector(".onpage");
+  const offset = () => strip.offsetHeight + (matchMedia("(max-width:1000px)").matches ? 0 : document.querySelector("body > nav").offsetHeight);
+  function toPart(part, smooth) {
+    const top = part === "company" ? 0 : scrollY + $("sec-" + part).getBoundingClientRect().top - offset() + 1;
+    scrollTo({top, behavior: smooth && !matchMedia("(prefers-reduced-motion:reduce)").matches ? "smooth" : "auto"});
+  }
+  function markPart() {
+    if (shown !== "ai") return;
+    const now = PARTS.filter(p => $("sec-" + p).getBoundingClientRect().top <= offset() + 80).pop() || PARTS[0];
+    strip.querySelectorAll("a").forEach(a => a.getAttribute("href") === "#" + now ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+  }
+  addEventListener("scroll", markPart, {passive: true}); addEventListener("resize", markPart);
+  // A second click on the same part still goes there.
+  strip.addEventListener("click", ev => { const a = ev.target.closest("a"); if (a && a.getAttribute("href") === location.hash) { ev.preventDefault(); toPart(location.hash.slice(1), true); } });
+  function show(first) {
+    let id = location.hash.slice(1);
+    const system = isSystem(id) ? id : "";
+    const part = PARTS.includes(id) ? id : "";
+    const page = system || part ? "ai" : (id in PAGES ? id : "home");
+    const samePage = page === shown && !first;
+    document.querySelectorAll(".view").forEach(v => v.classList.toggle("on", v.id === "view-" + page));
+    document.querySelectorAll("nav li a").forEach(a => a.getAttribute("href") === "#" + page ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    if (page === "ai") {
+      const pick = system || SYSTEMS[0].id;
+      document.querySelectorAll(".app").forEach(a => a.classList.toggle("on", a.id === "app-" + pick));
+      document.querySelectorAll(".pick").forEach(a => a.getAttribute("href") === "#" + pick ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+    }
+    document.title = (PAGES[page] ? PAGES[page] + " - " : "") + "Jenoz Blesson Amos";
+    shown = page;
+    if (system) {
+      const small = matchMedia("(max-width:1000px)").matches;
+      const top = small ? document.querySelector(`.pick[href="#${system}"]`) : $("sysh");
+      const bar = offset() + 24;
+      // Scroll only when the start of the system is not already on the screen.
+      const at = top.getBoundingClientRect().top;
+      if (first || !samePage || at < bar - 80 || at > innerHeight * .6) scrollTo(0, scrollY + at - bar);
+    } else if (part) {
+      toPart(part, samePage);
+    } else {
+      scrollTo(0, 0);
+      if (!first) document.querySelector("#view-" + page + " h1").focus({preventScroll: true});
+    }
+    markPart();
+  }
+  addEventListener("hashchange", () => show(false));
+  // A click on the page you are already on goes back to its top.
+  document.querySelectorAll('nav a[href^="#"]').forEach(a => a.addEventListener("click", () => { if (a.getAttribute("href") === "#" + shown || (a.classList.contains("me") && shown === "home")) scrollTo(0, 0); }));
+  show(true);
+
+  // Pictures open on top of the page.
+  const box = $("viewer");
+  document.querySelectorAll(".shot").forEach(b => { b.setAttribute("aria-label", "Make the picture larger: " + b.dataset.title); b.addEventListener("click", () => {
+    $("viewer-img").src = b.dataset.full; $("viewer-img").alt = b.querySelector("img").alt; $("viewer-title").textContent = b.dataset.title; box.showModal(); }); });
+  $("viewer-close").addEventListener("click", () => box.close());
+  box.addEventListener("click", ev => { if (ev.target === box) box.close(); });
+
+  // The AI model. It loads only when somebody asks the first question.
+  const BASE = "model/", reply = $("ask-reply"), send = $("ask-send"), field = $("ask-box");
+  let model = null;
+  const say = (text, title) => { reply.textContent = ""; if (title) { const b = document.createElement("b"); b.textContent = title; reply.append(b); } reply.append(text); };
+  async function load() {
+    if (!self.UKAML) await new Promise((ok, no) => { const s = document.createElement("script"); s.src = BASE + "ukaml.js"; s.onload = ok; s.onerror = no; document.head.append(s); });
+    const json = async n => { const r = await fetch(BASE + n); if (!r.ok) throw new Error(n); return r.json(); };
+    const [shape, pieces, topics] = await Promise.all([json("model.json"), json("word-pieces.json"), json("topic-words.json")]);
+    const r = await fetch(BASE + "model.bin"); if (!r.ok) throw new Error("model.bin");
+    const parts = [], reader = r.body.getReader(); let got = 0;
+    for (;;) { const {done, value} = await reader.read(); if (done) break; parts.push(value); got += value.length; say("Loading the model: " + Math.round(got / 1048576) + " of 20 MB"); }
+    return self.UKAML.fromFiles(shape, await new Blob(parts).arrayBuffer(), pieces, topics);
+  }
+  async function ask(text) {
+    text = text.trim();
+    if (!text) { say("Type a question first, or choose one above."); field.focus(); return; }
+    if (send.disabled) return;
+    field.value = text; send.disabled = true;
+    try {
+      if (!model) { say("Loading the model..."); model = await load(); }
+      say("Writing an answer...", text);
+      await new Promise(r => setTimeout(r, 60));
+      say(model.ask(text).reply, text);
+    } catch (err) {
+      say("The model didn't load. Check your connection and ask again, or open the model on its own page below.");
+    }
+    send.disabled = false;
+  }
+  $("ask-form").addEventListener("submit", ev => { ev.preventDefault(); ask(field.value); });
+  $("ask-suggest").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) ask(b.textContent); });
+}
+</script>
+</body></html>
