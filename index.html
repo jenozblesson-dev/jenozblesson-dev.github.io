@@ -147,8 +147,12 @@ dialog[open]{display:flex;flex-direction:column}.bar{display:flex;align-items:ce
 @media(max-width:860px){#view-home>.hero,#view-aml>.hero,#view-ai>.hero,#view-about>.hero{background-image:none}}
 .side{border-top:5px solid var(--main)}
 .hero .try input{border:2px solid var(--main);min-height:3.4rem}.hero .try form .btn{min-height:3.4rem}
-.try .or{margin-top:1.2rem;font-size:.95rem;font-weight:600}.sugg{margin-top:.5rem}
-.hero .sugg button{background:var(--pale);border:0;border-radius:2rem;color:var(--dark);padding:.4rem 1.1rem;font-weight:600}.hero .sugg button:hover{background:#bcd6c8}
+.chat{display:flex;flex-direction:column;justify-content:flex-end;gap:.8rem;min-height:8.5rem;margin-top:1.2rem}
+.try .you{align-self:flex-end;max-width:88%;margin:0;background:var(--main);color:#fff;border-radius:1.2rem 1.2rem 4px 1.2rem;padding:.6rem 1.1rem;overflow-wrap:anywhere}
+.bot{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:.7rem;align-items:end}.hero .bot .mk{width:2.6rem;height:2.6rem;background:var(--main);color:#fff}.bot .mk svg{width:1.5rem;height:1.5rem}
+.try .says{margin:0;background:var(--mist);border-radius:1.2rem 1.2rem 1.2rem 4px;padding:.8rem 1.1rem}
+.sugg{align-items:center;margin-top:.8rem;gap:.5rem}.sugg span{font-size:.92rem;font-weight:600}
+.hero .sugg button{background:var(--pale);border:0;border-radius:2rem;color:var(--dark);padding:.4rem .95rem;font-weight:600;font-size:.88rem}.hero .sugg button:hover{background:#bcd6c8}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -169,9 +173,9 @@ dialog[open]{display:flex;flex-direction:column}.bar{display:flex;align-items:ce
     <div class="leafp try" role="group" aria-labelledby="tryh">
       <h2 id="tryh">Try my AI model</h2>
       <p>I trained this small model from zero. Ask it about UK anti-money laundering (AML) rules.</p>
+      <div class="chat"><p class="you" id="ask-you" hidden></p><div class="bot"><span class="mk ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v3M7.5 7h9A2.5 2.5 0 0 1 19 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 16.5v-7A2.5 2.5 0 0 1 7.5 7zM9.5 12v1.5M14.5 12v1.5M2.5 12v2.5M21.5 12v2.5"/><circle cx="12" cy="3" r=".8"/></svg></span><p class="says" id="ask-reply" aria-live="polite">Hello. What would you like to know about UK AML? My first answer takes a moment, because the model (21 MB) loads into your browser.</p></div></div>
       <form id="ask-form"><input id="ask-box" type="text" maxlength="200" autocomplete="off" aria-label="Your question about UK AML rules" placeholder="Type a question about UK AML"><button class="btn" id="ask-send" type="submit">Ask</button></form>
-      <p class="or" id="orp">Or choose a question:</p><div class="sugg" id="ask-suggest" role="group" aria-labelledby="orp"><button type="button">What is customer due diligence?</button><button type="button">What is ongoing monitoring?</button></div>
-      <div class="reply" id="ask-reply" aria-live="polite">The answer appears here. The first one takes a moment, because the model (21 MB) loads into your browser.</div>
+      <div class="sugg" id="ask-suggest" role="group" aria-labelledby="orp"><span id="orp">Try:</span><button type="button" data-q="What is customer due diligence?">Customer due diligence</button><button type="button" data-q="What is ongoing monitoring?">Ongoing monitoring</button></div>
       <small>It can be wrong. Your question stays on your device. <a href="https://jenozblesson-dev.github.io/AI-UK-AML/" target="_blank" rel="noopener">Open the model on its own page</a></small>
     </div>
   </div></div>
@@ -450,7 +454,7 @@ dialog[open]{display:flex;flex-direction:column}.bar{display:flex;align-items:ce
   // The AI model. It loads only when somebody asks the first question.
   const BASE = "model/", reply = $("ask-reply"), send = $("ask-send"), field = $("ask-box");
   let model = null;
-  const say = (text, title) => { reply.textContent = ""; if (title) { const b = document.createElement("b"); b.textContent = title; reply.append(b); } reply.append(text); };
+  const you = $("ask-you"), say = text => { reply.textContent = text; };
   async function load() {
     if (!self.UKAML) await new Promise((ok, no) => { const s = document.createElement("script"); s.src = BASE + "ukaml.js"; s.onload = ok; s.onerror = no; document.head.append(s); });
     const json = async n => { const r = await fetch(BASE + n); if (!r.ok) throw new Error(n); return r.json(); };
@@ -462,21 +466,21 @@ dialog[open]{display:flex;flex-direction:column}.bar{display:flex;align-items:ce
   }
   async function ask(text) {
     text = text.trim();
-    if (!text) { say("Type a question first, or choose one above."); field.focus(); return; }
+    if (!text) { say("Type a question first, or choose a topic below."); field.focus(); return; }
     if (send.disabled) return;
-    field.value = text; send.disabled = true;
+    you.textContent = text; you.hidden = false; field.value = ""; send.disabled = true;
     try {
       if (!model) { say("Loading the model..."); model = await load(); }
-      say("Writing an answer...", text);
+      say("Writing an answer...");
       await new Promise(r => setTimeout(r, 60));
-      say(model.ask(text).reply, text);
+      say(model.ask(text).reply);
     } catch (err) {
-      say("The model didn't load. Check your connection and ask again, or open the model on its own page below.");
+      field.value = text; say("The model didn't load. Check your connection and ask again, or open the model on its own page below.");
     }
     send.disabled = false;
   }
   $("ask-form").addEventListener("submit", ev => { ev.preventDefault(); ask(field.value); });
-  $("ask-suggest").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) ask(b.textContent); });
+  $("ask-suggest").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) ask(b.dataset.q); });
 }
 </script>
 </body></html>
